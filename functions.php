@@ -25,3 +25,4 @@ function getTotalWeeks($courses) {
         0
     );
 }
+    
